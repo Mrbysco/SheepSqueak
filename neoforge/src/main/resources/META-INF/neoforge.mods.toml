@@ -15,12 +15,12 @@ Squeaky squeak
 [[dependencies.sheepsqueak]]
 modId="minecraft"
 type="REQUIRED"
-versionRange="[26.3,)"
+versionRange="[26.4,)"
 ordering="NONE"
 side="BOTH"
 [[dependencies.sheepsqueak]]
 modId="neoforge"
 type="REQUIRED"
-versionRange="[26.3.0.37-beta,)"
+versionRange="[26.4.0.4-beta,)"
 ordering="NONE"
 side="BOTH"
